@@ -1,0 +1,10 @@
+import type { Metadata } from "next";
+import { OverviewView } from "@/components/app/overview-view";
+
+export const metadata: Metadata = {
+  title: "Vue d'ensemble",
+};
+
+export default function AppHomePage() {
+  return <OverviewView />;
+}
